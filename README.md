@@ -6,8 +6,6 @@ Desenvolvedora de Software formada em **Desenvolvimento de Software Multiplatafo
 
 Tenho experiência em qualidade de software, automação de testes, análise de logs, desenvolvimento de APIs REST e computação em nuvem. Atualmente, direciono meus estudos e projetos para **Cloud Computing, DevOps, Infraestrutura e Desenvolvimento Backend**.
 
-Busco aplicar conhecimentos técnicos na construção, automação e manutenção de soluções escaláveis, seguras e eficientes.
-
 ---
 
 ## ☁️ Computação em Nuvem
@@ -121,7 +119,7 @@ Projeto acadêmico desenvolvido com Kotlin e Spring Boot, utilizando arquitetura
 - Git e GitHub
 - Docker
 - Jira
-- IntelliJ IDEA
+- IntelliJ IDE
 - VS Code
 - DBeaver
 
