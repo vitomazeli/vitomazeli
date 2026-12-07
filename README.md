@@ -1,143 +1,137 @@
-**`Analista de Testes de Software`**
+**`Desenvolvedora de Software | Computação em Nuvem`**
 
 # 👩‍💻 Vitória Tomazeli
 
-QA Automation Engineer focused on web and API testing.
+Desenvolvedora de Software formada em **Desenvolvimento de Software Multiplataforma pela FATEC**, com 2 anos de experiência profissional como Analista de QA, atuando com testes EMV no segmento de meios de pagamento.
 
-🔍 Experience with:
-- Playwright (Python)
-- Cypress (JavaScript)
-- REST API testing (RestAssured)
+Tenho experiência em qualidade de software, automação de testes, análise de logs, desenvolvimento de APIs REST e computação em nuvem. Atualmente, direciono meus estudos e projetos para **Cloud Computing, DevOps, Infraestrutura e Desenvolvimento Backend**.
 
-💡 I focus on building reliable automated test suites,
-validating user flows, and improving software quality.
+Busco aplicar conhecimentos técnicos na construção, automação e manutenção de soluções escaláveis, seguras e eficientes.
 
 ---
 
-## 🚀 Featured Projects
+## ☁️ Computação em Nuvem
 
-🔹 QA Playwright Tests  
-Automated tests for form validation using Page Object Model.
+Experiência prática em laboratórios e projetos acadêmicos com os principais provedores de cloud.
 
-🔹 API Tests RestAssured  
-API automation project with Java and JUnit.
+### Google Cloud Platform (GCP)
+**Google Cloud Computing Foundations**
 
-🔹 Cypress Project  
-End-to-end tests using Cypress.
+- Compute Engine e máquinas virtuais.
+- VPC, redes virtuais e Firewall Rules.
+- Cloud Storage e gerenciamento de buckets.
+- IAM e gerenciamento de permissões.
+- Cloud Monitoring e monitoramento de recursos.
+- Cloud Load Balancing.
+- Pub/Sub e comunicação assíncrona.
+- Cloud Functions e arquitetura Serverless.
+- Dataflow e Dataproc.
+
+### Amazon Web Services (AWS)
+
+- EC2 e gerenciamento de instâncias.
+- VPC, sub-redes e tabelas de rotas.
+- Internet Gateway e NAT Gateway.
+- IAM, Security Groups e Network ACLs.
+- EBS e CloudWatch.
+- Laboratórios práticos de infraestrutura pela AWS Academy.
+
+### Microsoft Azure
+
+- Fundamentos de infraestrutura em nuvem.
+- Azure App Service.
+- Arquitetura, gerenciamento e governança de ambientes cloud.
 
 ---
 
-## 📫 Contact
+## 🧪 Automação de Testes
 
-LinkedIn: https://linkedin.com/in/vitoria-tomazeli
+Experiência profissional e projetos pessoais envolvendo testes manuais e automatizados, validação de aplicações e APIs REST.
 
+### Playwright + Python + Pytest
+Projeto de automação de testes web com foco na validação de formulários, organização de cenários e investigação de defeitos.
+
+🔗 [Repositório](https://github.com/vitomazeli/qa-playwright-tests)
+
+### RestAssured + Java
+Projeto de automação de testes de APIs REST, aplicando boas práticas de organização, legibilidade e manutenção de testes automatizados.
+
+🔗 [Repositório](https://github.com/vitomazeli/api-tests-restassured)
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+## 💻 Desenvolvimento Full-Stack
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
+### KORA — Loja Inteligente | IoT
 
-<img 
-    align="left" 
-    alt="Java" 
-    title="Java"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" 
-/>
-     
-<img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
+Projeto acadêmico desenvolvido com Kotlin e Spring Boot, utilizando arquitetura baseada em API REST e integração com dispositivos IoT através do protocolo MQTT.
 
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
+**Backend:**
+- Kotlin e Spring Boot.
+- APIs REST.
+- MQTT para comunicação com dispositivos IoT.
+- SQLite para persistência de dados.
 
-<img 
-    align="left" 
-    alt="Cypress" 
-    title="Cypress"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" 
-/>
+**Frontend:**
+- Aplicação web integrada ao backend para gerenciamento da loja.
 
-<img 
-    align="left" 
-    alt="Selenium" 
-    title="Selenium"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" 
-/>        
+🔗 [Repositório Backend](https://github.com/vitomazeli/loja-inteligente-backend)
 
-     
-      
+🔗 [Repositório Frontend](https://github.com/vitomazeli/loja-inteligente-frontend)
 
+---
+
+## 🛠️ Tecnologias e Ferramentas
+
+**Linguagens**
+- Python
+- Java
+- JavaScript
+- TypeScript
+- Kotlin
+- SQL
+
+**Cloud & Infraestrutura**
+- AWS
+- Google Cloud Platform
+- Microsoft Azure
+- Linux
+- Redes e infraestrutura cloud
+- IAM e controle de acesso
+
+**Backend & Desenvolvimento**
+- Spring Boot
+- Node.js
+- APIs REST
+- MQTT
+- SQLite
+- MySQL
+- PostgreSQL
+
+**QA & Automação**
+- Playwright
+- Pytest
+- Selenium
+- Cypress
+- RestAssured
+- JUnit
+- Postman
+
+**Ferramentas**
+- Git e GitHub
+- Docker
+- Jira
+- IntelliJ IDEA
+- VS Code
+- DBeaver
+
+---
+
+## 📫 Contato
+- 📧 vitoriatomazeli@gmail.com
+
+## 📲 Redes Sociais
+- 💼 [LinkedIn](https://www.linkedin.com/in/vitoria-tomazeli/)
+- 🐙 [GitHub](https://github.com/vitomazeli)
+
+---
